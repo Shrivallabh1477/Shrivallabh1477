@@ -8,7 +8,7 @@
 
 Building practical AI-powered applications and learning by solving real-world problems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=firefox&logoColor=white)](https://shrivallabh-patil.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=firefox&logoColor=white)](https://shrivallabh1477.github.io/my-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrivallabh-patil-335b9824b/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shrivallabh1477)
 
@@ -91,7 +91,7 @@ I enjoy working across the AI development lifecycle—from data preparation and 
 
 I’m always interested in connecting with people working in AI, machine learning, data science, and software engineering.
 
-- 🌐 Portfolio: https://shrivallabh-patil.netlify.app/
+- 🌐 Portfolio: https://shrivallabh1477.github.io/my-portfolio/
 - 💼 LinkedIn: https://www.linkedin.com/in/shrivallabh-patil-335b9824b/
 - 🐙 GitHub: https://github.com/Shrivallabh1477
 
